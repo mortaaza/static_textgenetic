@@ -168,9 +168,9 @@ TOPICS = [
         "crumb": "Case study: City of Kitchener",
         "kicker": "Case study · Municipal · 2025",
         "title": "AI predictive maintenance for municipal fleets — City of Kitchener pilot | TextGenetic AI",
-        "description": "How TextGenetic AI won a $100,000 Pitch Kitchener pilot to apply real-time predictive analytics to the City of Kitchener's fleet, and productized it as Axion Fleet.",
+        "description": "How TextGenetic AI was selected for a Pitch Kitchener pilot to apply real-time predictive analytics to the City of Kitchener's fleet, and productized it as Axion Fleet.",
         "h1": "Predictive maintenance for a city fleet: the <em class=\"acc\">Kitchener pilot</em>",
-        "lead": "Chosen as one of three companies from ten finalists at Communitech's Fast Track Cities showcase, TextGenetic AI won a $100,000 Pitch Kitchener pilot to apply AI-driven, real-time predictive analytics to the City of Kitchener's vehicle fleet.",
+        "lead": "Chosen as one of three companies from ten finalists at Communitech's Fast Track Cities showcase, TextGenetic AI was selected for a Pitch Kitchener pilot to apply AI-driven, real-time predictive analytics to the City of Kitchener's vehicle fleet.",
         "body": """
 <h2>The challenge</h2>
 <p>A municipal fleet is hundreds of vehicles and assets with different ages, duty cycles and maintenance histories. Breakdowns are expensive twice over: the repair itself, and the service that doesn't get delivered while a vehicle is off the road. Maintenance schedules based on fixed intervals either over-service healthy vehicles or miss the ones about to fail.</p>
@@ -235,7 +235,7 @@ TOPICS = [
 <p>We work on two connected fronts. The first is <a href="/health-workflow-automation/">workflow automation for specialized care</a> — replacing lists, paper and memory with one coordinated view of patients, programs and reassessments. The second is <a href="/neuroanalytics/">neuroanalytics</a> — turning clinical signals into neural biomarkers and progression analytics for neurodegenerative disease. We are also building <a href="/long-term-care/">ChartDesk</a>, which makes the paper side of a long-term care resident's chart searchable for the nurse in charge.</p>
 
 <h2>How we got here</h2>
-<p>Our predictive engine was validated first where mistakes are expensive: a municipal fleet. The <a href="/predictive-maintenance-ai/">City of Kitchener pilot</a> ($100,000, Pitch Kitchener) proved the technology in live operations, and the Government of Canada selected it for the <a href="/isc-testing-stream/">ISC Testing Stream</a>. We then applied the same discipline to brain health.</p>
+<p>Our predictive engine was validated first where mistakes are expensive: a municipal fleet. The <a href="/predictive-maintenance-ai/">City of Kitchener pilot</a> (Pitch Kitchener) proved the technology in live operations, and the Government of Canada selected it for the <a href="/isc-testing-stream/">ISC Testing Stream</a>. We then applied the same discipline to brain health.</p>
 
 <h2>Principles</h2>
 <ul>
@@ -546,7 +546,7 @@ PAGES = [
   <article class="proj-item">
     <span class="badge">Municipal · 2025</span>
     <h2>City of Kitchener: AI fleet analytics pilot</h2>
-    <p>Chosen as 1 of 3 companies from 10 finalists at Communitech's Fast Track Cities for a $100,000 pilot: predictive maintenance that flags issues before breakdowns. Now productized as Axion Fleet, and selected for Innovative Solutions Canada's Testing Stream.</p>
+    <p>Chosen as 1 of 3 companies from 10 finalists at Communitech's Fast Track Cities for the Pitch Kitchener pilot program: predictive maintenance that flags issues before breakdowns. Now productized as Axion Fleet, and selected for Innovative Solutions Canada's Testing Stream.</p>
     <div class="links"><a href="/predictive-maintenance-ai/">Case study &rarr;</a><a href="/isc-testing-stream/">ISC selection &rarr;</a></div>
   </article>
 </div>
